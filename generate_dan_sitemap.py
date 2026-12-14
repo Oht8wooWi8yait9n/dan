@@ -24,10 +24,9 @@ CONTENT_SITEMAPS = [
     "https://dan.org/dan_divers_blog-sitemap.xml",
     "https://dan.org/page-sitemap.xml",
     "https://dan.org/post-sitemap.xml",
-    "https://dan.org/tribe_events-sitemap.xml",
 ]
 
-# Patterns in URLs that should be excluded (e.g. utility / auth pages)
+# Patterns in URLs that should be excluded (utility/auth pages, paid travel ads, ephemeral event stubs)
 EXCLUDE_URL_PATTERNS = [
     "/my-account",
     "/cart",
@@ -35,6 +34,9 @@ EXCLUDE_URL_PATTERNS = [
     "/login",
     "/password-reset",
     "/wp-login",
+    "/alert-diver/article/sponsored-",
+    "/alert-diver/advertisement",
+    "/event/",
 ]
 
 HEADERS = {
