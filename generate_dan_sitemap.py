@@ -26,7 +26,7 @@ CONTENT_SITEMAPS = [
     "https://dan.org/post-sitemap.xml",
 ]
 
-# Patterns in URLs that should be excluded (utility/auth pages, paid travel ads, ephemeral event stubs)
+# Patterns in URLs that should be excluded (utility/auth pages, paid/banner ads, store/referral promos, ephemeral events)
 EXCLUDE_URL_PATTERNS = [
     "/my-account",
     "/cart",
@@ -36,7 +36,19 @@ EXCLUDE_URL_PATTERNS = [
     "/wp-login",
     "/alert-diver/article/sponsored-",
     "/alert-diver/advertisement",
+    "-banner-ads",
+    "/referral-rewards",
+    "/dan-referral-rewards",
+    "/trip-insurance-rewards",
+    "/dan-store",
+    "-map-quote",
+    "/donate",
+    "-donate-to-dan",
+    "/privacy-policy",
+    "/terms-conditions",
     "/event/",
+    "/2021-dema-show-guide",
+    "-member-social",
 ]
 
 HEADERS = {
